@@ -1,5 +1,5 @@
 #
-lines = open("landscape.txt").read().splitlines()
+lines = open("landscape2.txt").read().splitlines()
 
 #
 x, y = map(int, input("Please, enter the coordinates (x,y):\n").split(","))
